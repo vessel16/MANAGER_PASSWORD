@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Виртуальное окружение (если будет)
+venv/
+env/
+
+# Наша база данных и ключи (чтобы не публиковать свои пароли в интернет)
+data/key.key
+data/passwords.json
+
+# Операционные системы
+.DS_Store
+Thumbs.db
